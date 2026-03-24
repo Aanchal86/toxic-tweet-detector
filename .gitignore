@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+models/bert_model/
+models/*.pkl
+.env
+venv/
